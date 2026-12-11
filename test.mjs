@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {observation} from './dist/model.js';import {parseObject} from './dist/core.js';
+test('an observation keeps uncertainty and discards non-string model entries',()=>{const n=observation({title:'A patterned leaf',visible:['green leaf',null,{html:'bad'}],explanation:'The pale areas may contain less pigment.',uncertainty:'Species cannot be established from this photo.',questions:['Look at the underside?']});assert.deepEqual(n.visible,['green leaf']);assert.match(n.uncertainty,/cannot/);});
+test('incomplete model evidence cannot become a saved note',()=>assert.throws(()=>observation({title:'certain',explanation:'guess'}),/evidence or uncertainty/));
+test('fenced JSON is accepted; arrays and broken output are rejected',()=>{assert.equal(parseObject('```json\n{"title":"Leaf"}\n```').title,'Leaf');assert.throws(()=>parseObject('[]'));assert.throws(()=>parseObject('not json'));});
