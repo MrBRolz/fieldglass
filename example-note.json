@@ -1,0 +1,21 @@
+{
+  "title": "Shadows and light on a book",
+  "visible": [
+    "A yellow book lies on a wooden table.",
+    "Small plant-like items sit on top of the book.",
+    "A sharp shadow of one plant falls onto the book surface.",
+    "Light-colored curtains or a wall background are out of focus.",
+    "A bright rectangular region of light appears on the book and table, with softer edges elsewhere."
+  ],
+  "explanation": "Everyday light science: the strong, directional-looking shadow suggests a light source coming from one side at an angle. The shadow’s size and sharpness depend on the light’s direction and whether the light is point-like or spread out (bigger/softer sources give softer shadows). The bright rectangle indicates a brighter area of illumination (possibly from a window) while other parts receive less light. The plant on the book blocks the light, projecting its outline as a shadow onto the book.",
+  "uncertainty": "The exact light source position, distance, and whether the light is from a window or other source are not certain from the single image.",
+  "questions": [
+    "If you move the light source left/right or up/down, how do the shadow direction and length change?",
+    "How does increasing the light source size (e.g., lamp vs. covered lamp/window) affect shadow sharpness?",
+    "Does changing the surface angle of the book or table alter how quickly the shadow grows or becomes softer?"
+  ],
+  "date": "2026-12-11T05:20:03.155Z",
+  "lens": "everyday science",
+  "question": "This is an AI-generated scene. What can a learner investigate about the light and shadows?",
+  "followups": []
+}
